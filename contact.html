@@ -26,21 +26,17 @@
         <section class="page-hero contact-hero">
             <div class="container page-hero-content">
                 <p class="eyebrow light">GET IN TOUCH</p>
-                <h1>Start a<br><em>conversation.</em></h1>
-                <p>For business enquiries and further information, connect with Jaliyan Ships.</p>
+                <h1>Discuss a vessel or<br><em>material enquiry.</em></h1>
+                <p>For shipowners, brokers, material buyers and other business enquiries.</p>
             </div>
         </section>
         <section class="container section-pad contact-layout">
             <div>
                 <p class="eyebrow">CONTACT DETAILS</p>
                 <h2>We’d be glad<br>to hear from <em>you.</em></h2>
-                <p class="muted">Use the enquiry form to get in touch. Verified company contact details will be added later.</p>
-                <div class="contact-detail"><span>PHONE</span>
-                    <p>+91 XXXXX XXXXX</p>
-                </div>
-                <div class="contact-detail"><span>OFFICE ADDRESS</span>
-                    <p>Add registered office address<br>City, State, India</p>
-                </div>
+                <p class="muted">For vessel recycling, recovered materials or documentation enquiries. Verified company phone and office details have not yet been published.</p>
+                <div class="contact-detail"><span>VESSEL ENQUIRIES</span><p>Vessel name, IMO number if available, current location and proposed recycling requirements.</p></div>
+                <div class="contact-detail"><span>MATERIAL ENQUIRIES</span><p>Material type, quantity and collection or delivery requirements.</p></div>
             </div>
             <form class="contact-form" id="enquiryForm" data-endpoint="https://formsubmit.co/ajax/lalatina431@gmail.com" method="post">
                 <p class="eyebrow">SEND AN ENQUIRY</p>
@@ -52,13 +48,13 @@
                         placeholder="Enter your name"></label>
                 <label>Email address<input name="email" type="email" required autocomplete="email" maxlength="254"
                         placeholder="name@example.com"></label>
-                <label>Subject<input name="subject" maxlength="150"
-                        placeholder="How can we help?"></label>
+                <label>Enquiry type<select name="subject" required><option value="">Select an enquiry type</option><option>Vessel recycling / ship breaking</option><option>Recovered steel or scrap</option><option>Marine machinery or equipment</option><option>Certifications / documentation</option><option>Other business enquiry</option></select></label>
+                <label>Company (optional)<input name="company" autocomplete="organization" maxlength="150" placeholder="Company or organisation"></label>
                 <label>Message<textarea name="message" rows="5" required maxlength="5000"
-                        placeholder="Write your message..."></textarea></label>
+                        placeholder="Describe your vessel or material requirement..."></textarea></label>
                 <button class="button button-primary" type="button" id="enquirySubmit" disabled>Send enquiry <span>↗</span></button>
                 <p class="form-feedback" role="status" aria-live="polite"></p>
-                <p class="form-note">Please do not include confidential information. Enquiries are processed by FormSubmit.</p>
+                <p class="form-note">Preview only: this form uses a test recipient, not an approved company mailbox. Do not submit real or confidential business information. Enquiries are processed by FormSubmit. <a href="privacy.html">Privacy information</a>.</p>
                 <noscript><p class="form-note">Please enable JavaScript to send your enquiry without leaving this page.</p></noscript>
             </form>
         </section>
