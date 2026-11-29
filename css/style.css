@@ -939,7 +939,6 @@ p { text-wrap: pretty; }
 .industry-gallery { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; align-items: center; }
 .gallery-preview { position: relative; display: block; background: var(--ocean); }
 .gallery-preview img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
-.gallery-preview span { position: absolute; inset: 0; margin: auto; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 50%; background: #103f43; color: #fff; border: 2px solid white; }
 .contact-form select { display: block; width: 100%; min-height: 48px; margin-top: 8px; padding: 12px 14px; border: 1px solid #b7cfcc; border-radius: 8px; background: #fff; color: var(--ink); font: 16px var(--font); }
 .contact-form select:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .form-note a { text-decoration: underline; }
