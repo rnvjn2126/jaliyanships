@@ -58,6 +58,15 @@ a {
     line-height: 1.2
 }
 
+.brand-name {
+    max-width: 150px;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: .6px;
+    text-transform: uppercase
+}
+
 .brand small {
     display: block;
     font: 600 9px Arial, Helvetica, sans-serif;
@@ -253,7 +262,7 @@ a {
     font-size: 14px
 }
 
-.arrow-link {
+.inline-link {
     display: inline-block;
     margin-top: 14px;
     color: var(--ocean);
@@ -263,7 +272,7 @@ a {
     padding-bottom: 7px
 }
 
-.arrow-link span {
+.inline-link span {
     padding-left: 12px;
     color: var(--teal)
 }
@@ -817,7 +826,7 @@ a {
 
 
 /* Larger non-overlapping interaction targets and visible keyboard focus. */
-.brand, .nav > a, .button, .text-link, .arrow-link, .contact-detail a {
+.brand, .nav > a, .button, .text-link, .inline-link, .contact-detail a {
     min-height: 48px;
     display: inline-flex;
     align-items: center;
@@ -861,6 +870,11 @@ p { text-wrap: pretty; }
 .nav { gap: clamp(14px, 2vw, 28px); }
 @media (min-width: 801px) and (max-width: 950px) { .nav { gap: 12px; } .site-header { padding-inline: 18px; } }
 @media (max-width: 800px) { .nav { gap: 0; } .brand img { max-height: 61px; } }
+@media (max-width: 520px) {
+    .brand { gap: 8px; }
+    .brand img { width: 96px; }
+    .brand-name { max-width: 115px; font-size: 12px; }
+}
 
 /* Gallery: native video controls, stable aspect ratio, no autoplay. */
 .gallery-intro { background: linear-gradient(120deg, #103f43, #17666b); min-height: 300px; }
@@ -894,7 +908,7 @@ p { text-wrap: pretty; }
 .legal-content li + li { margin-top: 8px; }
 
 
-/* Ship recycling redesign — industrial visual hierarchy, existing local media. */
+/* Ship recycling layout */
 .industrial-hero { min-height: clamp(570px, 78vh, 780px); background: linear-gradient(90deg, rgba(8,33,39,.95) 0%, rgba(8,33,39,.82) 43%, rgba(8,33,39,.30) 100%), url('../assets/hero.jpg') center/cover; border-bottom: 5px solid #d6a867; }
 .industrial-hero h1 { max-width: 860px; font-size: clamp(40px, 6.4vw, 82px); }
 .industrial-hero .hero-copy { max-width: 600px; font-size: clamp(16px,1.6vw,19px); }
@@ -921,7 +935,7 @@ p { text-wrap: pretty; }
 .material-list li { border-bottom: 1px solid var(--line); padding: 11px 0 11px 23px; position: relative; }
 .material-list li::before { content: ''; width: 8px; height: 8px; background: var(--teal); position: absolute; left: 0; top: 21px; }
 .split-copy .small-note { font-size: 12px; }
-.feature-band .arrow-link.light-link, .feature-band .arrow-link.light-link span { color: #d0f0ea; }
+.feature-band .inline-link.light-link, .feature-band .inline-link.light-link span { color: #d0f0ea; }
 .industry-gallery { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; align-items: center; }
 .gallery-preview { position: relative; display: block; background: var(--ocean); }
 .gallery-preview img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
@@ -933,7 +947,7 @@ p { text-wrap: pretty; }
 @media(max-width:520px) { .service-grid, .process-grid { grid-template-columns: 1fr; } .industry-strip span { font-size: 10px; padding-inline: 5px; } .industrial-hero .hero-content { padding-top: 70px; padding-bottom: 110px; } .industrial-hero h1 { letter-spacing: -1.5px; } }
 
 
-/* Supplied aerial yard photographs. Existing local assets serve as fallback. */
+/* Aerial yard photographs */
 .industrial-hero {
   background-color: #102d34;
   background-image: linear-gradient(90deg,rgba(8,33,39,.95),rgba(8,33,39,.72) 39%,rgba(8,33,39,.20)),url('../assets/jaliyan-yard-wide.jpg'),url('../assets/hero.jpg');
