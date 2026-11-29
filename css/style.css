@@ -964,3 +964,30 @@ p { text-wrap: pretty; }
 @media(max-width:600px) {
   .industrial-hero { background-image: linear-gradient(90deg,rgba(8,33,39,.94),rgba(8,33,39,.62)),url('../assets/jaliyan-yard-wide.jpg'),url('../assets/hero.jpg'); background-position: center,60% 50%,center; }
 }
+
+.yard-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 0;
+  background: #102d34;
+}
+.yard-hero .hero-content {
+  grid-area: 1 / 1;
+  width: auto;
+  padding: clamp(40px, 6vw, 96px);
+}
+.yard-hero .hero-note { display: none; }
+.yard-hero-photo {
+  grid-area: 1 / 2;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+.yard-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.yard-photos img { display: block; width: 100%; height: auto; }
+@media (max-width: 800px) {
+  .yard-hero, .yard-photos { grid-template-columns: 1fr; }
+  .yard-hero-photo { grid-area: auto; height: auto; }
+  .yard-hero .hero-content { grid-area: auto; padding: 36px 6%; }
+}
